@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Med Shop - Login</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: #fdfdfd;
+      width: 350px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+    h2 { color: #2980b9; margin-bottom: 20px; }
+    .input-field {
+      width: 100%; padding: 12px; margin: 10px 0;
+      border: 1px solid #000000; border-radius: 8px; font-size: 16px;
+    }
+    .btn {
+      width: 100%; padding: 12px; background: #2980b9; color: rgb(255, 255, 255);
+      border: none; border-radius: 8px; font-size: 18px; cursor: pointer;
+    }
+    .btn:hover { background: #08047a; }
+    .link {
+      display: block; margin-top: 15px; color: #000000;
+      text-decoration: none; font-size: 14px;
+    }
+    .link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Med Shop Login</h2>
+    <input type="text" placeholder="Username" class="input-field" required>
+    <input type="password" placeholder="Password" class="input-field" required>
+    <button class="btn">Login</button>
+    <a href="signup page.html" class="link">Don't have an account? Sign up</a>
+  </div>
+</body>
+</html>
